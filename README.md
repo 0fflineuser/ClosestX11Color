@@ -31,6 +31,17 @@ Screenshots
   <img width="60%" src="assets/ss2.png">
 </p>
 
+Running
+-------
+
+On NixOS the repository provides a `shell.nix` with Python, PyQt5 and
+pyrsistent:
+
+    nix-shell --run 'python main.py'
+
+Running `nix-shell` on its own enters the same environment, where `python
+main.py` starts the app.
+
 Contributors
 ------------
 
